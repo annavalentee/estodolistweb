@@ -64,8 +64,17 @@ def login():
 @app.route("/logout")
 def logout():
     session.clear()
+    flash("Você saiu do sistema.")
     return redirect("/login")
 
+#-----------------------------------
+# proteger as rotas aqui 
+@app.before_request
+def proteger_rotas():
+    publicas = ("login", "static")
+    if request.endpoint not in publicas and not session.get("login"):
+        return redirect("/login")
+    
 #-------------------------------------------
 # rota que mostra o formulário 
 @app.route("/adicionar", methods=["GET", "POST"])
