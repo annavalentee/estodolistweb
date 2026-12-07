@@ -1,0 +1,6 @@
+# segredos: NUNCA vão para o GitHub
+.env
+# Arquivos gerados
+__pycache__/
+.venv/
+.vercel/
