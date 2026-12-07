@@ -183,8 +183,8 @@ Tabela `tarefa`:
 
 ## Autor(a)
 
-**\[Seu nome completo]**
-
+**\[Anna Laura Barros Valente]**
+* Vercel: https://estodolistweb-2.vercel.app/
 * GitHub: (https://github.com/annavalentee)
 * E-mail: \[anna.valente.senai@gmail.com]
 
